@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin-top: 0;
+    font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+.hero-parent{
+    background-image: url(./images/Banner\ Image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 80px;
+    width: 1330px;
+    height: 600px;
+    color: rgb(255, 255, 255);
+}
+.hero-parent-child h3{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: -10px;
+}
+.hero-parent-child h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 95px;
+}
+.categories-parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+}
+.categories-child h1{
+    color: red;
+    font-width: bold;
+    font-size: 120px;
+    margin-bottom: 10px;
+}
+.categories-child p{
+    color: red;
+    font-weight: 500;
+    font-size: 25px;
+}
+.categories-child h3{
+    font-size: 50px;
+}
+.midnight-party-parent{
+    background-image:
+    linear-gradient(rgb(16, 16, 16), rgba(0, 0, 0, 0.15)),
+    url("./images/Vectorrr.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    margin-top: 60px;
+    margin-left: 80px;
+    width: 1330px;
+    height: 600px;
+    color: white;
+}
+.midnight-party-child{
+    margin-left: 120px;
+}
+.midnight-party-child h1{
+    font-size: 80px;
+    margin-top: -100px;
+    margin-bottom: 30px;
+}
+.join-button{
+    background:none;
+    color: white;
+    border: none;
+    margin-left: 90px;
+    font-size: 20px;
+    margin-top: 60px;
+    cursor: pointer;
+}
+.join-button:hover{
+    background-color: rgb(222, 62, 62);
+    padding: 10px;
+    border-radius: 12px;
+}
+.place-date-time-parent{
+    text-align: center;
+    background:linear-gradient(to bottom, #facdcd,#faf7f7);
+    margin: 80px;
+    padding: 80px;
+    border-radius: 15px;
+}
+.color-red{
+    color: red;
+}
+.join-button-2{
+    background:red;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 8px 25px;
+    cursor: pointer;
+}
+.join-button-2:hover{
+    background-color: rgb(91, 28, 28);
+}
